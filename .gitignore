@@ -1,0 +1,52 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Сборка проекта
+/dist/
+/build/
+*.bundle.js
+*.bundle.js.map
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Файлы покрытия тестов
+/coverage/
+.nyc_output/
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Файлы окружения
+.env
+.env.local
+.env.*.local
+
+# Webpack
+webpack-stats.json
