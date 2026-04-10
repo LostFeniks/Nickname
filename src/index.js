@@ -11,12 +11,12 @@ const testUsernames = [
   'user-',
   'user1234name',
   'русский',
-  'a'
+  'a',
 ];
 
 console.log('=== Username Validator ===\n');
 
-testUsernames.forEach(username => {
+testUsernames.forEach((username) => {
   const isValid = validator.validateUsername(username);
   console.log(`"${username}" -> ${isValid ? '✓ Valid' : '✗ Invalid'}`);
 });

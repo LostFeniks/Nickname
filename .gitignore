@@ -50,3 +50,7 @@ desktop.ini
 
 # Webpack
 webpack-stats.json
+
+# ESLint и Prettier
+.eslintcache
+.prettiercache
